@@ -1,0 +1,2 @@
+/workspaces
+/workspaces/:workspaceId
